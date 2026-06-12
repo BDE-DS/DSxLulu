@@ -1,0 +1,1381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lulu Group India x Digital Scholar | AI Training Curriculum</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #F5EDD6;
+    --gold-pale: #FBF7EE;
+    --ink: #1A1410;
+    --ink-mid: #3D3228;
+    --ink-soft: #6B5C4E;
+    --ink-muted: #9E8E82;
+    --cream: #FDFAF5;
+    --cream-dark: #F3EDE3;
+    --white: #FFFFFF;
+    --border: rgba(201,168,76,0.25);
+    --border-light: rgba(201,168,76,0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* =====================
+     COVER
+  ===================== */
+  .cover {
+    min-height: 100vh;
+    background: var(--ink);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px 64px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cover-deco {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.12);
+    pointer-events: none;
+  }
+  .cover-deco-1 { width: 520px; height: 520px; top: -180px; right: -160px; }
+  .cover-deco-2 { width: 320px; height: 320px; bottom: -100px; left: -100px; }
+
+  .cover-top {}
+
+  .cover-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 56px;
+  }
+  .cover-eyebrow::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .cover-collab {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 40px;
+  }
+
+  .cover-brand {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    background: rgba(201,168,76,0.08);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 20px;
+    padding: 5px 14px;
+    color: rgba(201,168,76,0.8);
+  }
+
+  .cover-x {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    color: rgba(255,255,255,0.25);
+    font-weight: 300;
+  }
+
+  .cover-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 72px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+    color: var(--white);
+    max-width: 780px;
+    margin-bottom: 28px;
+  }
+
+  .cover-headline em {
+    font-style: normal;
+    color: var(--gold);
+  }
+
+  .cover-subtitle {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.6);
+    max-width: 540px;
+    line-height: 1.8;
+    margin-bottom: 60px;
+  }
+
+  .cover-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+
+  .cover-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 0;
+    border: 1px solid rgba(201,168,76,0.18);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .cover-meta-item {
+    padding: 20px 28px;
+    border-right: 1px solid rgba(201,168,76,0.12);
+  }
+  .cover-meta-item:last-child { border-right: none; }
+
+  .cover-meta-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+    margin-bottom: 6px;
+  }
+
+  .cover-meta-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .cover-meta-sub {
+    font-size: 11px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.4);
+    margin-top: 4px;
+  }
+
+  .cover-confidential {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    background: rgba(201,168,76,0.08);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 20px;
+    padding: 5px 14px;
+    color: rgba(201,168,76,0.6);
+    letter-spacing: 0.06em;
+  }
+
+  /* =====================
+     MAIN CONTENT
+  ===================== */
+  .content {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 80px 40px;
+  }
+
+  hr.divider {
+    border: none;
+    border-top: 1px solid var(--border-light);
+    margin: 64px 0;
+  }
+
+  /* =====================
+     EYEBROW + SECTION TITLE
+  ===================== */
+  .eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .eyebrow::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    margin-bottom: 14px;
+  }
+
+  .section-lead {
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--ink-soft);
+    line-height: 1.8;
+    max-width: 640px;
+    margin-bottom: 48px;
+  }
+
+  /* =====================
+     OVERVIEW BLOCK
+  ===================== */
+  .overview-block {
+    background: var(--ink);
+    border-radius: 16px;
+    padding: 48px 52px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 0;
+  }
+
+  .overview-block .ov-deco {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.10);
+    pointer-events: none;
+  }
+  .ov-deco-1 { width: 340px; height: 340px; top: -120px; right: -100px; }
+  .ov-deco-2 { width: 200px; height: 200px; bottom: -80px; left: -60px; }
+
+  .overview-block .eyebrow { color: var(--gold); }
+  .overview-block .eyebrow::after { background: rgba(201,168,76,0.2); }
+
+  .overview-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(24px, 3.5vw, 34px);
+    font-weight: 600;
+    color: var(--white);
+    line-height: 1.25;
+    margin-bottom: 18px;
+    position: relative;
+  }
+
+  .overview-body {
+    font-size: 15px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.85;
+    max-width: 620px;
+    position: relative;
+    margin-bottom: 40px;
+  }
+
+  .overview-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: relative;
+  }
+
+  .overview-pill {
+    background: rgba(201,168,76,0.08);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(201,168,76,0.75);
+    letter-spacing: 0.05em;
+  }
+
+  /* =====================
+     MODULE CARDS
+  ===================== */
+  .module-card {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    padding: 40px 44px;
+    margin-bottom: 24px;
+  }
+
+  .module-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+
+  .module-number {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .module-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-end;
+  }
+
+  .module-tag {
+    background: var(--gold-pale);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--ink-soft);
+    letter-spacing: 0.04em;
+  }
+
+  .module-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+
+  .module-objective {
+    font-size: 13.5px;
+    font-weight: 300;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    margin-bottom: 32px;
+    max-width: 600px;
+  }
+
+  .module-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 24px;
+  }
+
+  .topics-box {
+    background: var(--cream-dark);
+    border-radius: 10px;
+    padding: 24px 26px;
+  }
+
+  .outcome-box {
+    background: var(--gold-pale);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .outcome-box .outcome-text {
+    margin-bottom: 20px;
+  }
+
+  .outcome-box .tools-row {
+    border-top: 1px solid var(--border);
+    padding-top: 16px;
+    margin-top: auto;
+  }
+
+  .box-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .box-label::after {
+    content: '';
+    display: block;
+    width: 28px;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .topics-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .topics-list li {
+    font-size: 13.5px;
+    font-weight: 400;
+    color: var(--ink-mid);
+    line-height: 1.6;
+    padding: 9px 0 9px 18px;
+    position: relative;
+    border-bottom: 1px solid rgba(201,168,76,0.1);
+  }
+  .topics-list li:last-child { border-bottom: none; }
+
+  .topics-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 17px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--gold);
+  }
+
+  .outcome-text {
+    font-size: 13.5px;
+    font-weight: 400;
+    color: var(--ink-mid);
+    line-height: 1.7;
+  }
+
+  .tools-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .tools-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-right: 4px;
+    width: 100%;
+    margin-bottom: 4px;
+  }
+
+  .tool-chip {
+    background: transparent;
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 20px;
+    padding: 4px 13px;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--ink-soft);
+  }
+
+  /* =====================
+     COMMERCIAL BLOCK
+  ===================== */
+  .commercial-section {
+    background: var(--ink);
+    border-radius: 16px;
+    padding: 52px 52px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .commercial-section .com-deco {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.09);
+    pointer-events: none;
+  }
+  .com-deco-1 { width: 400px; height: 400px; top: -160px; right: -140px; }
+
+  .commercial-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    position: relative;
+  }
+
+  .commercial-left {}
+
+  .commercial-amount-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .commercial-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1;
+    margin-bottom: 8px;
+    letter-spacing: -0.02em;
+  }
+
+  .commercial-gst {
+    font-size: 13px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.45);
+  }
+
+  .commercial-right {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 4px;
+  }
+
+  .commercial-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .commercial-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--gold);
+    flex-shrink: 0;
+  }
+
+  .commercial-item-text {
+    font-size: 13.5px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.6;
+  }
+
+  .commercial-item-text strong {
+    color: rgba(255,255,255,0.9);
+    font-weight: 500;
+  }
+
+  /* =====================
+     FOOTER
+  ===================== */
+  footer {
+    background: var(--ink);
+    padding: 40px 64px;
+  }
+
+  .footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 28px;
+  }
+
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--gold);
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 32px;
+  }
+
+  .footer-link {
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.35);
+    text-decoration: none;
+    letter-spacing: 0.04em;
+  }
+
+  .footer-divider {
+    border: none;
+    border-top: 1px solid rgba(201,168,76,0.1);
+    margin-bottom: 20px;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    font-size: 11px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.25);
+    letter-spacing: 0.06em;
+  }
+
+  /* =====================
+     GLITTER SECTION
+  ===================== */
+  .glitter-section {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    background: var(--ink);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #glitterCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .glitter-text {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    pointer-events: none;
+  }
+
+  .glitter-eyebrow {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(201,168,76,0.7);
+    margin-bottom: 20px;
+  }
+
+  .glitter-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 58px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    color: rgba(255,255,255,0.92);
+  }
+
+  .glitter-headline em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  /* =====================
+     TRAINER SECTION
+  ===================== */
+  .trainer-section {
+    background: var(--ink);
+    border-radius: 16px;
+    padding: 52px 52px;
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 52px;
+    align-items: start;
+  }
+
+  .trainer-section .tr-deco {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.09);
+    pointer-events: none;
+  }
+  .tr-deco-1 { width: 380px; height: 380px; top: -140px; right: -120px; }
+  .tr-deco-2 { width: 220px; height: 220px; bottom: -80px; left: -60px; }
+
+  .trainer-left { position: relative; }
+
+  .trainer-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: 18px;
+    letter-spacing: -0.01em;
+  }
+
+  .trainer-bio {
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.62);
+    line-height: 1.85;
+    margin-bottom: 36px;
+  }
+
+  .trainer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .trainer-contact-row {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+  }
+
+  .trainer-contact-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    min-width: 64px;
+    flex-shrink: 0;
+  }
+
+  .trainer-contact-value {
+    font-size: 13px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.55);
+  }
+
+  .trainer-right {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    position: relative;
+  }
+
+  .trainer-cred-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.12);
+    border-radius: 10px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .trainer-cred-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+    flex-shrink: 0;
+    margin-top: 6px;
+  }
+
+  .trainer-cred-text {
+    font-size: 13.5px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.72);
+    line-height: 1.65;
+  }
+
+  /* =====================
+     RESPONSIVE
+  ===================== */
+  @media (max-width: 700px) {
+    .cover { padding: 40px 28px; }
+    .cover-meta-grid { grid-template-columns: 1fr 1fr; }
+    .cover-bottom { flex-direction: column; align-items: flex-start; }
+    .content { padding: 48px 24px; }
+    .overview-block { padding: 36px 28px; }
+    .module-card { padding: 32px 24px; }
+    .module-grid { grid-template-columns: 1fr; }
+    .trainer-section { grid-template-columns: 1fr; gap: 32px; padding: 36px 28px; }
+    .commercial-inner { flex-direction: column; }
+    footer { padding: 32px 24px; }
+    .footer-main { flex-direction: column; align-items: flex-start; }
+    .footer-links { flex-direction: column; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== GLITTER HERO ==================== -->
+<div class="glitter-section">
+  <canvas id="glitterCanvas"></canvas>
+  <div class="glitter-text">
+    <span class="glitter-eyebrow">Digital Scholar × Lulu Group India</span>
+    <h2 class="glitter-headline">Where your team's<br><em>AI journey begins.</em></h2>
+  </div>
+</div>
+
+<!-- ==================== COVER ==================== -->
+<section class="cover">
+  <div class="cover-deco cover-deco-1"></div>
+  <div class="cover-deco cover-deco-2"></div>
+
+  <div class="cover-top">
+    <div class="cover-eyebrow">AI Corporate Training Curriculum</div>
+    <div class="cover-collab">
+      <div class="cover-brand">Lulu Group India</div>
+      <div class="cover-x">×</div>
+      <div class="cover-brand">Digital Scholar</div>
+    </div>
+    <h1 class="cover-headline">AI Training for the<br><em>Digital Marketing</em><br>Team</h1>
+    <p class="cover-subtitle">A focused, hands-on two-day program for Lulu Group's digital marketing function. Every module is built around real marketing tasks, with frameworks and workflows ready to deploy from the next working day.</p>
+  </div>
+
+  <div class="cover-bottom">
+    <div class="cover-meta-grid">
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Duration</div>
+        <div class="cover-meta-value">10</div>
+        <div class="cover-meta-sub">Hours Total</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Format</div>
+        <div class="cover-meta-value">2</div>
+        <div class="cover-meta-sub">Days. 5 Hours Each</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Modules</div>
+        <div class="cover-meta-value">5</div>
+        <div class="cover-meta-sub">Full Coverage</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Team Size</div>
+        <div class="cover-meta-value">30+</div>
+        <div class="cover-meta-sub">Participants</div>
+      </div>
+    </div>
+    <div class="cover-confidential">Confidential. Prepared exclusively for Lulu Group India</div>
+  </div>
+</section>
+
+<!-- ==================== CONTENT ==================== -->
+<main class="content">
+
+  <!-- TRAINING OVERVIEW -->
+  <div class="eyebrow">Training Overview</div>
+  <div class="overview-block">
+    <div class="ov-deco ov-deco-1"></div>
+    <div class="ov-deco ov-deco-2"></div>
+    <div class="eyebrow">Program Brief</div>
+    <h2 class="overview-title">A two-day AI program built for every function within Lulu Group's digital marketing team.</h2>
+    <p class="overview-body">From SEO and performance marketing to social content, analytics, and automation, the team moves from occasional AI use to a structured daily practice. Sessions are delivered offline in Kochi, with live demonstrations and domain-specific examples drawn from the retail and e-commerce context throughout.</p>
+    <div class="overview-pills">
+      <div class="overview-pill">Offline. Kochi, Kerala</div>
+      <div class="overview-pill">Live Instructor-Led</div>
+      <div class="overview-pill">Retail and E-commerce Context</div>
+      <div class="overview-pill">Immediate Implementation Focus</div>
+      <div class="overview-pill">30 to 40 Participants</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- MODULE 1 -->
+  <div class="module-card">
+    <div class="module-header">
+      <div class="module-number">Module 01</div>
+      <div class="module-tags">
+        <span class="module-tag">AI Literacy</span>
+        <span class="module-tag">Prompt Engineering</span>
+      </div>
+    </div>
+    <h3 class="module-title">AI Literacy and Prompt Engineering for Marketers</h3>
+    <p class="module-objective">Build a shared foundation across the team. Every participant understands how AI tools think and how to direct them for marketing-specific outputs.</p>
+    <div class="module-grid">
+      <div class="topics-box">
+        <div class="box-label">Topics Covered</div>
+        <ul class="topics-list">
+          <li>The AI landscape decoded. Where ChatGPT, Claude, Grok, and Perplexity sit and which one a marketer should reach for first</li>
+          <li>Why most prompts fail. The gap between asking AI and directing AI, and how to close it</li>
+          <li>The C.R.A.F.T. framework. A structured prompt architecture for ad copy, briefs, captions, and campaign reports</li>
+          <li>Prompt patterns that trigger better outputs. Role stacking, context loading, and format forcing</li>
+          <li>Model selection logic. Matching the right AI engine to the right marketing task every time</li>
+        </ul>
+      </div>
+      <div class="outcome-box">
+        <div class="box-label">Outcome</div>
+        <p class="outcome-text">Participants can architect structured prompts for real marketing tasks and deploy the right tool for every job.</p>
+        <div class="tools-row">
+          <span class="tools-label">Tools</span>
+          <span class="tool-chip">ChatGPT</span>
+          <span class="tool-chip">Claude</span>
+          <span class="tool-chip">Grok</span>
+          <span class="tool-chip">Perplexity</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODULE 2 -->
+  <div class="module-card">
+    <div class="module-header">
+      <div class="module-number">Module 02</div>
+      <div class="module-tags">
+        <span class="module-tag">SEO</span>
+        <span class="module-tag">AEO</span>
+        <span class="module-tag">Content</span>
+      </div>
+    </div>
+    <h3 class="module-title">AI for SEO. Content and Technical</h3>
+    <p class="module-objective">Show the team how AI compresses weeks of SEO work into hours, across both content and technical layers.</p>
+    <div class="module-grid">
+      <div class="topics-box">
+        <div class="box-label">Topics Covered</div>
+        <ul class="topics-list">
+          <li>Keyword clustering at scale. Feeding GSC data into AI to surface high-intent topic clusters competitors are missing</li>
+          <li>Technical SEO triage with AI. Interpreting crawl errors, restructuring meta layers, and prioritising fixes by impact</li>
+          <li>Competitive gap analysis. Feeding rival URLs into AI to expose content voids and ranking opportunities instantly</li>
+          <li>AEO content engineering. Writing product pages, FAQs, and long-form content that ranks on search and surfaces in AI-generated answers</li>
+          <li>Building a repeatable weekly SEO intelligence workflow that runs in under 30 minutes</li>
+        </ul>
+      </div>
+      <div class="outcome-box">
+        <div class="box-label">Outcome</div>
+        <p class="outcome-text">Participants can run keyword research, surface content gaps, and produce search-optimised content faster using AI alongside GSC and SEMrush data.</p>
+        <div class="tools-row">
+          <span class="tools-label">Tools</span>
+          <span class="tool-chip">ChatGPT</span>
+          <span class="tool-chip">Claude</span>
+          <span class="tool-chip">Google Search Console</span>
+          <span class="tool-chip">SEMrush</span>
+          <span class="tool-chip">Perplexity</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MODULE 3 -->
+  <div class="module-card">
+    <div class="module-header">
+      <div class="module-number">Module 03</div>
+      <div class="module-tags">
+        <span class="module-tag">Performance Marketing</span>
+        <span class="module-tag">Paid Media</span>
+      </div>
+    </div>
+    <h3 class="module-title">AI for Performance Marketing. Meta and Google</h3>
+    <p class="module-objective">Equip the paid media team to use AI across every stage of campaign work, from creative ideation to performance analysis.</p>
+    <div class="module-grid">
+      <div class="topics-box">
+        <div class="box-label">Topics Covered</div>
+        <ul class="topics-list">
+          <li>Ad copy at scale. Generating high-converting variants across emotional angles — urgency, FOMO, value-led, humor — in minutes</li>
+          <li>Creative intelligence. Using AI to architect static and video ad concepts directly from audience and product briefs</li>
+          <li>Funnel-mapped messaging. AI-generated copy calibrated for awareness, consideration, and conversion stages</li>
+          <li>Campaign data decoded. Feeding Meta Ads Manager and Google Ads Console exports into AI to surface ROAS patterns, budget leaks, and scaling signals</li>
+          <li>Audience engineering. Building lookalike seed profiles and targeting hypotheses using AI before spending on testing</li>
+        </ul>
+      </div>
+      <div class="outcome-box">
+        <div class="box-label">Outcome</div>
+        <p class="outcome-text">Participants can produce ad creative at scale, extract performance signals from live campaign data, and make faster, smarter media decisions.</p>
+        <div class="tools-row">
+          <span class="tools-label">Tools</span>
+          <span class="tool-chip">ChatGPT</span>
+          <span class="tool-chip">Claude</span>
+          <span class="tool-chip">Meta Ads Manager</span>
+          <span class="tool-chip">Google Ads Console</span>
+          <span class="tool-chip">Meta Ads Library</span>
+          <span class="tool-chip">Google Ads Transparency Center</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODULE 4 -->
+  <div class="module-card">
+    <div class="module-header">
+      <div class="module-number">Module 04</div>
+      <div class="module-tags">
+        <span class="module-tag">Social Media</span>
+        <span class="module-tag">Visuals</span>
+        <span class="module-tag">Video</span>
+      </div>
+    </div>
+    <h3 class="module-title">AI for Social Media. Content, Visuals and Video</h3>
+    <p class="module-objective">Build an AI-powered content engine for social that covers ideation, visual creation, video production, and platform-specific publishing.</p>
+    <div class="module-grid">
+      <div class="topics-box">
+        <div class="box-label">Topics Covered</div>
+        <ul class="topics-list">
+          <li>Trend interception. Pulling real-time content signals from Google Trends, Reddit, and platform data using AI in under 10 minutes</li>
+          <li>Visual asset generation. Triggering AI image tools to produce product shots, lifestyle visuals, and campaign moodboards on demand</li>
+          <li>Short-form video production. Scripting, voiceover generation, and video creation for Reels and YouTube Shorts inside AI tools</li>
+          <li>Platform-native copy. Engineering hooks, captions, and descriptions calibrated for Instagram, LinkedIn, and YouTube algorithms</li>
+          <li>Content multiplication. One master brief repurposed into 5 platform-specific formats using a single AI prompt chain</li>
+        </ul>
+      </div>
+      <div class="outcome-box">
+        <div class="box-label">Outcome</div>
+        <p class="outcome-text">Participants can run a full content production cycle, from trend to visual to published post, using AI without depending on a design team for every output.</p>
+        <div class="tools-row">
+          <span class="tools-label">Tools</span>
+          <span class="tool-chip">ChatGPT</span>
+          <span class="tool-chip">Claude</span>
+          <span class="tool-chip">Midjourney</span>
+          <span class="tool-chip">Runway</span>
+          <span class="tool-chip">Kling</span>
+          <span class="tool-chip">Higgsfield</span>
+          <span class="tool-chip">Canva AI</span>
+          <span class="tool-chip">ElevenLabs</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODULE 5 -->
+  <div class="module-card">
+    <div class="module-header">
+      <div class="module-number">Module 05</div>
+      <div class="module-tags">
+        <span class="module-tag">Analytics</span>
+        <span class="module-tag">Reporting</span>
+      </div>
+    </div>
+    <h3 class="module-title">Social Media Analytics and Reporting with AI</h3>
+    <p class="module-objective">Shift the team from manual reporting to AI-powered insight generation, where raw data becomes a finished report in minutes.</p>
+    <div class="module-grid">
+      <div class="topics-box">
+        <div class="box-label">Topics Covered</div>
+        <ul class="topics-list">
+          <li>Data ingestion and pattern recognition. Feeding GA4 and campaign exports into AI to surface trends, drop-offs, and growth signals automatically</li>
+          <li>Behavioural intelligence. Using AI to detect audience engagement shifts, content fatigue, and platform performance anomalies</li>
+          <li>Automated performance narratives. Building weekly summaries that self-generate from raw data without manual interpretation</li>
+          <li>AI-generated insight decks. Turning campaign numbers into stakeholder-ready presentations without touching a slide manually</li>
+          <li>Reporting architecture. Designing a daily, weekly, and monthly AI-assisted review rhythm that keeps the team ahead of the data</li>
+        </ul>
+      </div>
+      <div class="outcome-box">
+        <div class="box-label">Outcome</div>
+        <p class="outcome-text">Participants can go from raw campaign data to a finished insights report in under 20 minutes using AI.</p>
+        <div class="tools-row">
+          <span class="tools-label">Tools</span>
+          <span class="tool-chip">ChatGPT</span>
+          <span class="tool-chip">Claude</span>
+          <span class="tool-chip">GA4</span>
+          <span class="tool-chip">Meta Ads Manager</span>
+          <span class="tool-chip">Google Ads Console</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ABOUT THE TRAINER -->
+  <div class="eyebrow">About the Trainer</div>
+  <div class="trainer-section">
+    <div class="tr-deco tr-deco-1"></div>
+    <div class="tr-deco tr-deco-2"></div>
+
+    <div class="trainer-left">
+      <h2 class="trainer-name">Rishi Jain</h2>
+      <p class="trainer-bio">Co-Founder of Digital Scholar, recognized as the Best Digital Marketing Institute in India in 2024 by Elets. His training is not theoretical. Every session is built around live demonstrations, hands-on exercises, and workflows participants can use the same day.</p>
+      <div class="trainer-contact">
+        <div class="trainer-contact-row">
+          <span class="trainer-contact-label">Email</span>
+          <span class="trainer-contact-value">bde@digitalscholar.in</span>
+        </div>
+        <div class="trainer-contact-row">
+          <span class="trainer-contact-label">Website</span>
+          <span class="trainer-contact-value">digitalscholar.in/corporate-training-2</span>
+        </div>
+        <div class="trainer-contact-row">
+          <span class="trainer-contact-label">LinkedIn</span>
+          <span class="trainer-contact-value">linkedin.com/in/rrishijain</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="trainer-right">
+      <div class="trainer-cred-card">
+        <div class="trainer-cred-dot"></div>
+        <div class="trainer-cred-text">Delivered corporate AI training to teams at Deloitte, Lakme, IDP Education, UTI Mutual Fund, and Autodesk.</div>
+      </div>
+      <div class="trainer-cred-card">
+        <div class="trainer-cred-dot"></div>
+        <div class="trainer-cred-text">Trained teams at Publicis Sapient, Axis Bank, and over 30 other organisations.</div>
+      </div>
+      <div class="trainer-cred-card">
+        <div class="trainer-cred-dot"></div>
+        <div class="trainer-cred-text">Experience spans manufacturing, real estate, FMCG, finance, and edtech sectors.</div>
+      </div>
+      <div class="trainer-cred-card">
+        <div class="trainer-cred-dot"></div>
+        <div class="trainer-cred-text">Best Digital Marketing Institute in India, 2024, recognized by Elets.</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- COMMERCIAL -->
+  <div class="eyebrow">Investment</div>
+  <div class="commercial-section">
+    <div class="com-deco com-deco-1"></div>
+    <div class="commercial-inner">
+      <div class="commercial-left">
+        <div class="commercial-amount-label">Training Investment</div>
+        <div class="commercial-amount">INR 12,00,000</div>
+        <div class="commercial-gst">Plus 18% GST applicable. Conveyance for Kochi travel additional.</div>
+      </div>
+      <div class="commercial-right">
+        <div class="commercial-item">
+          <div class="commercial-dot"></div>
+          <div class="commercial-item-text"><strong>10 Hours</strong>. Offline, Instructor-Led Delivery</div>
+        </div>
+        <div class="commercial-item">
+          <div class="commercial-dot"></div>
+          <div class="commercial-item-text"><strong>5 Modules</strong>. Full Curriculum Coverage</div>
+        </div>
+        <div class="commercial-item">
+          <div class="commercial-dot"></div>
+          <div class="commercial-item-text"><strong>Prompt Library</strong>. Ready-to-Use Marketing Templates</div>
+        </div>
+        <div class="commercial-item">
+          <div class="commercial-dot"></div>
+          <div class="commercial-item-text"><strong>Post-Session</strong>. Reference Materials Included</div>
+        </div>
+        <div class="commercial-item">
+          <div class="commercial-dot"></div>
+          <div class="commercial-item-text"><strong>50% Advance</strong> to confirm. Balance 7 days before session.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">Digital Scholar</div>
+    <div class="footer-links">
+      <a href="mailto:bde@digitalscholar.in" class="footer-link">bde@digitalscholar.in</a>
+      <a href="https://digitalscholar.in" class="footer-link">digitalscholar.in</a>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="footer-bottom">Prepared by Rishi Jain, Digital Scholar. Confidential. Prepared exclusively for Lulu Group India.</div>
+</footer>
+
+<script>
+(function() {
+  const canvas = document.getElementById('glitterCanvas');
+  const ctx = canvas.getContext('2d');
+
+  function resize() {
+    canvas.width = canvas.offsetWidth;
+    canvas.height = canvas.offsetHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  const GOLD_COLORS = [
+    'rgba(201,168,76,',
+    'rgba(245,220,120,',
+    'rgba(255,240,160,',
+    'rgba(180,140,50,',
+    'rgba(230,195,90,',
+    'rgba(255,255,200,',
+  ];
+
+  // ---- SUNBEAMS ----
+  const beams = Array.from({ length: 7 }, (_, i) => ({
+    angle: -0.35 + i * 0.12,
+    width: 60 + Math.random() * 120,
+    alpha: 0.018 + Math.random() * 0.028,
+    speed: 0.00008 + Math.random() * 0.00012,
+    offset: Math.random() * Math.PI * 2,
+  }));
+
+  // ---- PARTICLES ----
+  function makeParticle() {
+    const side = Math.random();
+    return {
+      x: side < 0.5 ? Math.random() * canvas.width : (side < 0.75 ? 0 : canvas.width),
+      y: side < 0.5 ? (Math.random() < 0.5 ? 0 : canvas.height) : Math.random() * canvas.height,
+      vx: (Math.random() - 0.5) * 0.5,
+      vy: (Math.random() - 0.45) * 0.6,
+      size: 0.8 + Math.random() * 2.4,
+      color: GOLD_COLORS[Math.floor(Math.random() * GOLD_COLORS.length)],
+      alpha: 0,
+      maxAlpha: 0.4 + Math.random() * 0.6,
+      life: 0,
+      maxLife: 120 + Math.random() * 200,
+      twinkleSpeed: 0.04 + Math.random() * 0.06,
+      twinkleOffset: Math.random() * Math.PI * 2,
+      shape: Math.random() < 0.3 ? 'star' : 'circle',
+      rotation: Math.random() * Math.PI * 2,
+      rotSpeed: (Math.random() - 0.5) * 0.06,
+    };
+  }
+
+  const PARTICLE_COUNT = 220;
+  let particles = Array.from({ length: PARTICLE_COUNT }, makeParticle);
+  // stagger initial life
+  particles.forEach(p => { p.life = Math.random() * p.maxLife; });
+
+  // ---- BOKEH ORBS ----
+  const orbs = Array.from({ length: 12 }, () => ({
+    x: Math.random() * 1.4 - 0.2,
+    y: Math.random() * 1.4 - 0.2,
+    r: 60 + Math.random() * 160,
+    alpha: 0.04 + Math.random() * 0.07,
+    color: GOLD_COLORS[Math.floor(Math.random() * GOLD_COLORS.length)],
+    speed: 0.0003 + Math.random() * 0.0005,
+    offset: Math.random() * Math.PI * 2,
+  }));
+
+  function drawStar(ctx, x, y, r, alpha, color, rotation) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(rotation);
+    ctx.beginPath();
+    for (let i = 0; i < 4; i++) {
+      const angle = (i / 4) * Math.PI * 2;
+      const ox = Math.cos(angle) * r;
+      const oy = Math.sin(angle) * r;
+      const ix = Math.cos(angle + Math.PI / 4) * r * 0.35;
+      const iy = Math.sin(angle + Math.PI / 4) * r * 0.35;
+      if (i === 0) ctx.moveTo(ox, oy);
+      else ctx.lineTo(ox, oy);
+      ctx.lineTo(ix, iy);
+    }
+    ctx.closePath();
+    ctx.fillStyle = color + alpha + ')';
+    ctx.fill();
+    ctx.restore();
+  }
+
+  let t = 0;
+
+  function draw() {
+    const W = canvas.width, H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+
+    // background gradient
+    const bg = ctx.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0, '#1A1410');
+    bg.addColorStop(0.5, '#221a0f');
+    bg.addColorStop(1, '#1A1410');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // sunbeams from top-center
+    const cx = W * 0.5, cy = -H * 0.1;
+    beams.forEach(b => {
+      const a = b.angle + Math.sin(t * b.speed + b.offset) * 0.04;
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(a);
+      const grad = ctx.createLinearGradient(0, 0, 0, H * 1.6);
+      grad.addColorStop(0, `rgba(201,168,76,${b.alpha * 1.4})`);
+      grad.addColorStop(0.4, `rgba(201,168,76,${b.alpha})`);
+      grad.addColorStop(1, 'rgba(201,168,76,0)');
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.moveTo(-b.width / 2, 0);
+      ctx.lineTo(b.width / 2, 0);
+      ctx.lineTo(b.width * 1.8, H * 1.6);
+      ctx.lineTo(-b.width * 1.8, H * 1.6);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    });
+
+    // horizontal glow band
+    const band = ctx.createLinearGradient(0, H * 0.38, 0, H * 0.62);
+    band.addColorStop(0, 'rgba(201,168,76,0)');
+    band.addColorStop(0.5, 'rgba(201,168,76,0.055)');
+    band.addColorStop(1, 'rgba(201,168,76,0)');
+    ctx.fillStyle = band;
+    ctx.fillRect(0, 0, W, H);
+
+    // bokeh orbs
+    orbs.forEach(o => {
+      const ox = (o.x + Math.sin(t * o.speed + o.offset) * 0.06) * W;
+      const oy = (o.y + Math.cos(t * o.speed * 0.7 + o.offset) * 0.06) * H;
+      const grad = ctx.createRadialGradient(ox, oy, 0, ox, oy, o.r);
+      grad.addColorStop(0, o.color + o.alpha + ')');
+      grad.addColorStop(1, o.color + '0)');
+      ctx.beginPath();
+      ctx.arc(ox, oy, o.r, 0, Math.PI * 2);
+      ctx.fillStyle = grad;
+      ctx.fill();
+    });
+
+    // glitter particles
+    particles.forEach((p, i) => {
+      p.life++;
+      p.x += p.vx;
+      p.y += p.vy;
+      p.rotation += p.rotSpeed;
+
+      const progress = p.life / p.maxLife;
+      const twinkle = 0.5 + 0.5 * Math.sin(p.life * p.twinkleSpeed + p.twinkleOffset);
+
+      if (progress < 0.15) {
+        p.alpha = (progress / 0.15) * p.maxAlpha * twinkle;
+      } else if (progress > 0.75) {
+        p.alpha = ((1 - progress) / 0.25) * p.maxAlpha * twinkle;
+      } else {
+        p.alpha = p.maxAlpha * twinkle;
+      }
+
+      if (p.life >= p.maxLife) {
+        particles[i] = makeParticle();
+        return;
+      }
+
+      if (p.shape === 'star') {
+        drawStar(ctx, p.x, p.y, p.size * 1.4, p.alpha, p.color, p.rotation);
+      } else {
+        // circle with glow
+        const glow = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.size * 2.5);
+        glow.addColorStop(0, p.color + p.alpha + ')');
+        glow.addColorStop(0.4, p.color + (p.alpha * 0.5) + ')');
+        glow.addColorStop(1, p.color + '0)');
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size * 2.5, 0, Math.PI * 2);
+        ctx.fillStyle = glow;
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size * 0.5, 0, Math.PI * 2);
+        ctx.fillStyle = p.color + Math.min(p.alpha * 1.8, 1) + ')';
+        ctx.fill();
+      }
+    });
+
+    // top-center radial source glow
+    const sourceGlow = ctx.createRadialGradient(cx, cy + 20, 0, cx, cy + 20, W * 0.45);
+    sourceGlow.addColorStop(0, 'rgba(245,220,120,0.18)');
+    sourceGlow.addColorStop(0.3, 'rgba(201,168,76,0.07)');
+    sourceGlow.addColorStop(1, 'rgba(201,168,76,0)');
+    ctx.fillStyle = sourceGlow;
+    ctx.fillRect(0, 0, W, H);
+
+    t++;
+    requestAnimationFrame(draw);
+  }
+
+  draw();
+})();
+</script>
+</body>
+</html>
